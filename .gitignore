@@ -35,12 +35,7 @@ logs/*.log
 *.log
 
 # Dataset Uploads & Outputs (Ignore raw uploaded data & outputs, retain READMEs)
-dataset/*.csv
-dataset/media/*
-!dataset/media/.gitkeep
-dataset/output/*
-!dataset/output/.gitkeep
-!dataset/README.md
+
 
 # Testing & IDE
 .pytest_cache/
