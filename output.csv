@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,payment,Trusted transaction or payment alert from HDFC Bank.,0.78,message_0243;message_0102;message_0101
+msg_091,mute,scam,Likely phishing/scam attempt (High semantic scam indicator (0.50)).,0.8075,message_0238;message_0381
+msg_090,digest,greeting,Low urgency informational update routed to daily digest.,0.6125,none
+msg_048,mute,scam,Likely phishing/scam attempt (High semantic scam indicator (0.50)).,0.8128,message_0151;message_0237;message_0152
+msg_040,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.824,message_0194;message_0136;message_0078
+msg_075,digest,business_update,Low urgency informational update routed to daily digest.,0.6494,message_0206;message_0205
+msg_005,digest,promotion,Promotional update aggregated into digest to reduce notification fatigue.,0.7875,message_0401;message_0065;message_0049
+msg_104,digest,greeting,Low urgency informational update routed to daily digest.,0.6549,message_0224;message_0383;message_0232
+msg_069,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8219,message_0014;message_0123;message_0177
+msg_107,notify,payment,Financial transaction or payment reminder.,0.7438,message_0213;message_0235;message_0056
+msg_070,digest,payment,Financial transaction or payment reminder.,0.7819,message_0213;message_0201;message_0087
+msg_003,digest,greeting,Low urgency informational update routed to daily digest.,0.68,message_0400;message_0031;message_0061
+msg_099,digest,event,Calendar invitation or scheduled event update.,0.7579,message_0227;message_0055;message_0118
+msg_008,mute,business_update,Low priority message muted to minimize user distraction.,0.7646,message_0296;message_0071;message_0072
+msg_092,notify,payment,Trusted transaction or payment alert from American Express.,0.705,none
+msg_060,digest,promotion,Promotional update aggregated into digest to reduce notification fatigue.,0.7973,message_0284;message_0176;message_0404
+msg_004,digest,event,Calendar invitation or scheduled event update.,0.68,message_0245;message_0005;message_0064
+msg_030,mute,promotion,Group 'Myntra Marketplace' is muted by user.,0.7845,message_0401;message_0050;message_0049
+msg_045,digest,greeting,Low urgency informational update routed to daily digest.,0.7775,message_0146;message_0145;message_0070
+msg_052,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8013,message_0208;message_0207;message_0159
+msg_009,mute,greeting,Group 'Match Night Crew' is muted by user.,0.6869,message_0074;message_0343;message_0292
+msg_071,digest,greeting,Low urgency informational update routed to daily digest.,0.7775,message_0166;message_0197;message_0046
+msg_016,notify,urgent,High semantic urgency requiring immediate user attention.,0.77,message_0213;message_0202;message_0184
+msg_065,mute,promotion,Likely phishing/scam attempt (Sender has 6 recent user report(s)).,0.8275,message_0261;message_0185;message_0186
+msg_038,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8222,message_0079;message_0131;message_0080
+msg_086,mute,business_update,Likely phishing/scam attempt (Official domain 'thrillophilia.com' does not match sender domain 'link.wame.pro').,0.7263,message_0222
+msg_014,digest,promotion,Promotional message muted per user opt-out preference for Swish.,0.68,message_0258;message_0018;message_0017
+msg_094,digest,promotion,Promotional update aggregated into digest to reduce notification fatigue.,0.605,none
+msg_029,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.832,message_0401;message_0050;message_0049
+msg_105,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8038,message_0373;message_0233
+msg_002,notify,payment,Direct user mention in 'Checkout Platform Co-workers' group.,0.883,message_0003;message_0059;message_0169
+msg_010,digest,business_update,Low urgency informational update routed to daily digest.,0.68,message_0011;message_0242;message_0075
+msg_078,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0025;message_0199;message_0095
+msg_013,digest,promotion,Promotional update aggregated into digest to reduce notification fatigue.,0.7775,message_0019;message_0081;message_0082
+msg_018,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0213;message_0202;message_0184
+msg_044,notify,payment,High-priority message in admin group 'Myntra Marketplace'.,0.7753,message_0199;message_0025;message_0095
+msg_032,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8285,message_0119;message_0285;message_0325
+msg_106,digest,personal,Low urgency informational update routed to daily digest.,0.6549,message_0376;message_0234;message_0377
+msg_006,notify,payment,High-priority message in admin group 'Green Acres Society Notices'.,0.8847,message_0097;message_0067;message_0029
+msg_109,mute,scam,Likely phishing/scam attempt (High semantic scam indicator (0.50)).,0.811,message_0151;message_0237;message_0152
+msg_108,mute,urgent,Likely phishing/scam attempt (Official domain 'chase.com' does not match sender domain 'chase-secure-alert.com').,0.7693,message_0094;message_0093;message_0236
+msg_019,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.7925,message_0094;message_0236;message_0093
+msg_088,mute,personal,Group 'Myntra Marketplace' is muted by user.,0.7438,message_0390;message_0049;message_0050
+msg_056,notify,event,Direct user mention in 'Mehra Family' group.,0.7775,message_0168;message_0167;message_0123
+msg_027,mute,promotion,Likely phishing/scam attempt (Official domain 'thrillophilia.com' does not match sender domain 'link.wame.pro').,0.805,message_0272;message_0033;message_0007
+msg_050,digest,event,Calendar invitation or scheduled event update.,0.6275,message_0279;message_0155;message_0156
+msg_083,digest,personal,Low urgency informational update routed to daily digest.,0.6338,message_0218;message_0003;message_0219
+msg_063,notify,payment,Financial transaction or payment reminder.,0.8775,message_0181;message_0182;message_0164
+msg_033,digest,urgent,High semantic urgency requiring immediate user attention.,0.8775,message_0121;message_0122;message_0009
+msg_061,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8228,message_0123;message_0177;message_0039
+msg_020,digest,urgent,High semantic urgency requiring immediate user attention.,0.8325,message_0025;message_0199;message_0095
+msg_017,mute,payment,Group 'Myntra Marketplace' is muted by user.,0.6836,message_0025;message_0199;message_0095
+msg_058,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0123;message_0177;message_0194
+msg_026,mute,payment,Likely phishing/scam attempt (Official domain 'amazon.in' does not match sender domain 'amazonpay-delivery.in').,0.79,message_0032;message_0107;message_0108
+msg_047,digest,personal,Low urgency informational update routed to daily digest.,0.7811,message_0139;message_0149;message_0150
+msg_046,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8235,message_0148;message_0166;message_0198
+msg_042,digest,urgent,High semantic urgency requiring immediate user attention.,0.8851,message_0150;message_0140;message_0139
+msg_079,digest,payment,Financial transaction or payment reminder.,0.7775,message_0213;message_0202;message_0184
+msg_098,digest,event,Calendar invitation or scheduled event update.,0.7553,message_0226;message_0168;message_0359
+msg_037,digest,greeting,Low urgency informational update routed to daily digest.,0.7775,message_0029;message_0129;message_0057
+msg_007,digest,greeting,Low urgency informational update routed to daily digest.,0.7819,message_0008;message_0070;message_0069
+msg_085,mute,business_update,Likely phishing/scam attempt (Official domain 'hdfc.bank.in' does not match sender domain 'hdfcbank-kyc.in').,0.7113,message_0221
+msg_001,digest,greeting,Low urgency informational update routed to daily digest.,0.8815,message_0240;message_0029;message_0129
+msg_021,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8215,message_0029;message_0044;message_0129
+msg_028,mute,promotion,Likely phishing/scam attempt (Official domain 'thrillophilia.com' does not match sender domain 'link.wame.pro').,0.805,message_0034;message_0112;message_0111
+msg_012,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8215,message_0247;message_0020;message_0080
+msg_064,mute,scam,Likely phishing/scam attempt (High semantic scam indicator (0.50)).,0.8063,message_0213;message_0201;message_0087
+msg_103,digest,greeting,Low urgency informational update routed to daily digest.,0.7583,message_0065;message_0382;message_0231
+msg_031,notify,event,High-priority message in admin group 'Checkout Platform Co-workers'.,0.7911,message_0397;message_0218;message_0003
+msg_057,notify,personal,Direct user mention in 'Checkout Platform Co-workers' group.,0.7843,message_0059;message_0169;message_0117
+msg_087,mute,personal,Group 'Land and Plot Leads' is muted by user.,0.7438,message_0392;message_0223;message_0204
+msg_067,notify,payment,High-priority message in admin group 'Green Acres Society Notices'.,0.8816,message_0098;message_0068;message_0029
+msg_039,notify,payment,Direct user mention in 'International School Parents Group' group.,0.8821,message_0051;message_0403;message_0331
+msg_082,digest,personal,Low urgency informational update routed to daily digest.,0.7338,message_0218;message_0003;message_0219
+msg_066,mute,promotion,Promotional message muted per user opt-out preference for Target.,0.7413,message_0188;message_0187
+msg_049,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8315,message_0154;message_0291;message_0153
+msg_015,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0025;message_0199;message_0095
+msg_051,mute,promotion,Promotional message muted per user opt-out preference for Flipkart.,0.7725,message_0257;message_0103;message_0157
+msg_097,notify,urgent,High semantic urgency requiring immediate user attention.,0.7517,message_0359;message_0168;message_0226
+msg_089,digest,event,Calendar invitation or scheduled event update.,0.7125,none
+msg_053,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.833,message_0411;message_0161;message_0253
+msg_059,digest,promotion,Promotional update aggregated into digest to reduce notification fatigue.,0.7775,message_0213;message_0202;message_0184
+msg_024,mute,promotion,Promotional message muted per user opt-out preference for Flipkart.,0.7725,message_0257;message_0103;message_0157
+msg_072,digest,payment,Financial transaction or payment reminder.,0.77,message_0025;message_0199;message_0095
+msg_036,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8275,message_0283;message_0127;message_0128
+msg_076,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8013,message_0208;message_0207;message_0159
+msg_055,digest,urgent,High semantic urgency requiring immediate user attention.,0.8828,message_0166;message_0198;message_0046
+msg_102,digest,greeting,Low urgency informational update routed to daily digest.,0.665,message_0371;message_0230;message_0003
+msg_080,digest,greeting,Low urgency informational update routed to daily digest.,0.7775,message_0029;message_0129;message_0057
+msg_093,notify,payment,Trusted transaction or payment alert from FedEx.,0.705,none
+msg_034,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8249,message_0042;message_0013;message_0123
+msg_035,notify,payment,Trusted transaction or payment alert from RazorpayX.,0.78,message_0281;message_0125;message_0126
+msg_101,digest,personal,Low urgency informational update routed to daily digest.,0.6596,message_0370;message_0229;message_0268
+msg_041,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.7967,message_0137;message_0138
+msg_011,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8233,message_0014;message_0123;message_0177
+msg_110,mute,scam,Likely phishing/scam attempt (High semantic scam indicator (0.50)).,0.7815,message_0238;message_0381
+msg_095,notify,payment,Financial transaction or payment reminder.,0.7475,message_0202;message_0184;message_0201
+msg_074,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8395,message_0301;message_0204;message_0358
+msg_073,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0213;message_0202;message_0184
+msg_054,notify,payment,Financial transaction or payment reminder.,0.7775,message_0164;message_0163;message_0399
+msg_068,digest,greeting,Low urgency informational update routed to daily digest.,0.7775,message_0191;message_0010;message_0038
+msg_100,notify,payment,Financial transaction or payment reminder.,0.7628,message_0362;message_0228;message_0117
+msg_062,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8327,message_0043;message_0029;message_0129
+msg_096,digest,event,Calendar invitation or scheduled event update.,0.6125,none
+msg_043,mute,spam,Likely phishing/scam attempt (High semantic spam indicator (0.60)).,0.8175,message_0029;message_0129;message_0057
+msg_077,digest,event,Calendar invitation or scheduled event update.,0.8926,message_0403;message_0331;message_0209
+msg_081,digest,personal,Low urgency informational update routed to daily digest.,0.7338,message_0331;message_0209;message_0217
+msg_025,digest,greeting,Low urgency informational update routed to daily digest.,0.68,message_0239;message_0004;message_0105
+msg_084,digest,business_update,Low urgency informational update routed to daily digest.,0.6013,message_0220
+msg_022,notify,payment,Financial transaction or payment reminder.,0.8775,message_0099;message_0100;message_0151

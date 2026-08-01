@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+
+# Logs
+logs/*.log
+*.log
+
+# Dataset Uploads & Outputs (Ignore raw uploaded data & outputs, retain READMEs)
+dataset/*.csv
+dataset/media/*
+!dataset/media/.gitkeep
+dataset/output/*
+!dataset/output/.gitkeep
+!dataset/README.md
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+
+# Node / Web App leftovers (if any)
+node_modules/
+dist/

@@ -1,0 +1,38 @@
+You are a Multimodal Message Understanding Agent.
+Analyze the following text message and extract its semantic meaning.
+
+Message Text:
+"""
+{text}
+"""
+
+Context:
+Conversation Type: {conversation_type}
+Sender Context: {sender_info}
+
+Extract and return JSON with:
+- intent (e.g., payment_request, event_invitation, account_alert, casual_chat, promotion, warning, reminder, greeting, business_update)
+- topic (e.g., banking, real_estate, security, travel, social, education, e_commerce)
+- urgency_score (float 0.0 to 1.0)
+- payment_request (boolean)
+- event_info (boolean)
+- promotion (boolean)
+- greeting (boolean)
+- reminder (boolean)
+- business_update (boolean)
+- spam_indicators (list of strings)
+- scam_indicators (list of strings)
+- forward_indicators (list of strings)
+- call_to_action (string or null)
+- entities:
+  - people (list of names)
+  - organizations (list of orgs/brands)
+  - locations (list of places/addresses)
+  - dates (list of dates/days)
+  - times (list of times)
+  - phone_numbers (list of phone numbers)
+  - urls (list of links/URLs)
+  - money (list of currency/amounts)
+  - reference_ids (list of codes/IDs/OTP)
+  - keywords (list of key phrases)
+- confidence (float 0.0 to 1.0)

@@ -1,0 +1,45 @@
+{
+  "run_id": "run_20260801_145112",
+  "start_time": "2026-08-01T14:51:12.721979",
+  "end_time": "2026-08-01T14:51:13.086477",
+  "duration_seconds": 0.36,
+  "total_messages_processed": 110,
+  "validation_passed": true,
+  "written_files": [
+    "/app/applet/output.csv",
+    "/app/applet/dataset/output/output.csv"
+  ],
+  "warnings": [],
+  "errors": [],
+  "metrics": {
+    "decision_validation": {
+      "total_evaluated": 110,
+      "total_valid": 110,
+      "total_invalid": 0,
+      "is_passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    "output_csv_validation": {
+      "output_path": "/app/applet/output.csv",
+      "row_count": 110,
+      "expected_row_count": 110,
+      "is_passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    "project_health": {
+      "is_healthy": true,
+      "total_python_files": 93,
+      "syntax_errors": [],
+      "import_errors": [],
+      "missing_required_files": [],
+      "warnings": [],
+      "quality_checks": {
+        "folder_structure_complete": true,
+        "ast_syntax_clean": true,
+        "output_csv_present": true
+      }
+    }
+  }
+}

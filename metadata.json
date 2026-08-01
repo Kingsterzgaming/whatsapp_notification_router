@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Notification Router",
+  "description": "Enterprise multimodal AI pipeline and notification routing engine for WhatsApp messages with decision validation and submission packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
